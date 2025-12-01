@@ -2,6 +2,7 @@
 #include <string.h>
 using namespace std;
 
+//Obsolete
 const char* check_combination(char* s, char* t, int n){    
     for(int i=0;i<n;i++) {
         if(strcmp(s,t) == 0)return "YES";
